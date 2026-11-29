@@ -6,18 +6,6 @@
 
 </div>
 
----
-
-## 🚀 About Me
-
-🎓 I'm a student passionate about technology, software development, agentic ai and cloud computing.
-
-💻 I enjoy learning new technologies, exploring how systems work, and building projects that turn ideas into reality.
-
-🌱 Currently strengthening my skills in programming, web development, cloud technologies, and DevOps.
-
-
----
 
 ## 🛠️ Tech Stack & Skills
 
@@ -40,6 +28,19 @@
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
+
+
+
+
+## 🚀 About Me
+
+🎓 I'm a student passionate about technology, software development, agentic ai and cloud computing.
+
+💻 I enjoy learning new technologies, exploring how systems work, and building projects that turn ideas into reality.
+
+🌱 Currently strengthening my skills in programming, web development, cloud technologies, and DevOps.
+
+
 
 ---
 
@@ -75,6 +76,7 @@
 <img src="https://streak-stats.demolab.com?user=sup6-ai&theme=tokyonight&hide_border=true" height="165" />
 
 </div>
+
 
 ---
 
