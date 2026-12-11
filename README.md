@@ -2,10 +2,21 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Student+%7C+Aspiring+Developer;Python+%7C+JavaScript+%7C+React;AWS+%7C+Docker+%7C+Linux;Learning+%2C+Building+%2C+Growing+Every+Day" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Student+%7C+Aspiring+Developer;Python+%7C+JavaScript+%7C+React;AWS+%7C+Docker+%7C+Linux;AI+%7C+Cloud+%7C+DevOps;Learning+%2C+Building+%2C+Growing+Every+Day" alt="Typing SVG" />
 
 </div>
 
+---
+
+## 🚀 About Me
+
+🎓 I'm a student passionate about technology, software development, Agentic AI, and cloud computing.
+
+💻 I enjoy learning new technologies, exploring how systems work, and building projects that turn ideas into reality.
+
+🌱 Currently strengthening my skills in programming, web development, AI integrations, cloud technologies, and DevOps.
+
+---
 
 ## 🛠️ Tech Stack & Skills
 
@@ -13,54 +24,54 @@
 
 ### 💻 Programming & Web Development
 
-<img src="https://skillicons.dev/icons?i=python,js,react,nodejs" />
+<img src="https://skillicons.dev/icons?i=python,js,react,nodejs,html,css" />
 
-### ☁️ Cloud & DevOps
+### ☁️ Cloud, DevOps & Deployment
 
-<img src="https://skillicons.dev/icons?i=aws,docker,linux,ubuntu" />
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,ubuntu,cloudflare,vercel" />
 
-### 🗄️ Database
+### 🗄️ Databases & Data Storage
 
-<img src="https://skillicons.dev/icons?i=mysql" />
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,redis" />
 
-### ⚙️ Tools
+**pgvector** — Vector similarity search and AI-oriented data storage.
+
+### 🤖 AI, Observability & Integrations
+
+- OpenTelemetry (OTel)
+- AI integration hooks
+- SDK integrations
+- Agentic AI concepts
+- AI usage tracking and optimisation
+
+### ⚙️ Tools & Development Environment
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
-
-
-
-## 🚀 About Me
-
-🎓 I'm a student passionate about technology, software development, agentic ai and cloud computing.
-
-💻 I enjoy learning new technologies, exploring how systems work, and building projects that turn ideas into reality.
-
-🌱 Currently strengthening my skills in programming, web development, cloud technologies, and DevOps.
-
-
-
 ---
 
 ## 📚 Currently Learning
 
-- 🐍 Python programming & problem-solving
+- 🐍 Python programming and problem-solving
 - 🌐 JavaScript and React development
 - ⚛️ Building interactive web applications
-- ☁️ AWS cloud fundamentals
-- 🐳 Docker & containerization
+- 🤖 Agentic AI and AI integrations
+- 📡 OpenTelemetry and observability
+- 🔗 Hooks and SDK integrations
+- 🗄️ SQLite, PostgreSQL, Redis and pgvector
+- ☁️ AWS and Cloudflare
+- 🚀 Vercel deployment
+- 🐳 Docker and containerisation
 - 🐧 Linux and command-line tools
-- 🗃️ SQL and database management
 
 ---
 
 ## 📌 Featured Projects
 
-> 🚧 I'm continuously working on projects to improve my skills and apply what I learn.
-
-- 🔹 **DevPulse** — GitHub repository analytics dashboard *(in development)*
+- 🔹 **AI Receipt** — AI usage intelligence platform for tracking AI usage, costs, carbon impact, and optimisation opportunities.
+- 🔹 **DevPulse** — GitHub repository analytics dashboard *(in development)*.
 - 🔹 More projects coming as I continue learning and building!
 
 ---
@@ -76,7 +87,6 @@
 <img src="https://streak-stats.demolab.com?user=sup6-ai&theme=tokyonight&hide_border=true" height="165" />
 
 </div>
-
 
 ---
 
