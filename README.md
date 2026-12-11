@@ -16,6 +16,7 @@
 
 🌱 Currently strengthening my skills in programming, web development, AI integrations, cloud technologies, and DevOps.
 
+💻 Portfolio link - http://127.0.0.1:5500/index.html
 ---
 
 ## 🛠️ Tech Stack & Skills
